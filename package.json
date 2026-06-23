@@ -1,0 +1,15 @@
+{
+  "name": "qr-screen-share",
+  "version": "1.0.0",
+  "description": "สแกน QR แล้วแชร์จอมือถือมาคอมแบบเรียลไทม์ ผ่าน WebRTC",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
